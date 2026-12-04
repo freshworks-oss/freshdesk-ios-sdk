@@ -15,6 +15,11 @@ HOW TO USE (for developers):
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-04
+#### Bug Fixes
+- Disabled swipe gestures to resolve the blank screen issue encountered during navigation.
+- Fixed an intermittent crash that occurred when multiple consecutive calls were made to the authenticateAndUpdate API.
+
 ## [1.6.0] - 2026-11-27
 #### Enhancement
 - Added the setBotVariables API for passing variables to structured bots, along with support for closing the SDK screen and opening URLs.
