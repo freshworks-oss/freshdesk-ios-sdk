@@ -14,7 +14,7 @@
 		</data>
 		<key>Modules/FreshdeskSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		l6Q5rAlWgXm62fhy1yUQeH9FTdg=
+		bDKCppK2fZ9mhEMjj1+YGVW0BxI=
 		</data>
 		<key>Modules/FreshdeskSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -30,7 +30,7 @@
 		</data>
 		<key>Modules/FreshdeskSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		l6Q5rAlWgXm62fhy1yUQeH9FTdg=
+		bDKCppK2fZ9mhEMjj1+YGVW0BxI=
 		</data>
 		<key>Modules/FreshdeskSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -74,7 +74,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hQjVLsdrzHPuSN81j3lwbME/f/RC6DwFAlHdTb9BMS4=
+			Fzgqk0HF2ceHBz7lWTOlPV0LyrutxzM05QfiK8oVSVc=
 			</data>
 		</dict>
 		<key>Modules/FreshdeskSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -102,7 +102,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			hQjVLsdrzHPuSN81j3lwbME/f/RC6DwFAlHdTb9BMS4=
+			Fzgqk0HF2ceHBz7lWTOlPV0LyrutxzM05QfiK8oVSVc=
 			</data>
 		</dict>
 		<key>Modules/FreshdeskSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>

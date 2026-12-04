@@ -11143,7 +11143,7 @@
       "kind": "StringLiteral",
       "offset": 1641,
       "length": 7,
-      "value": "\"1.6.0\""
+      "value": "\"1.6.1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDConstants.swift",
@@ -11757,7 +11757,7 @@
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/View\/SDKWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8638,
+      "offset": 8710,
       "length": 4,
       "value": "true"
     },
@@ -11792,21 +11792,21 @@
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/View\/SDKWebView.swift",
       "kind": "StringLiteral",
-      "offset": 3070,
+      "offset": 3062,
       "length": 6,
       "value": "\"html\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/View\/SDKWebView.swift",
       "kind": "StringLiteral",
-      "offset": 3103,
+      "offset": 3095,
       "length": 4,
       "value": "\"js\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/View\/SDKWebView.swift",
       "kind": "StringLiteral",
-      "offset": 4249,
+      "offset": 4241,
       "length": 7,
       "value": "\"index\""
     },
@@ -12093,14 +12093,14 @@
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Core\/Freshworks.swift",
       "kind": "BooleanLiteral",
-      "offset": 10716,
+      "offset": 10900,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Core\/Freshworks.swift",
       "kind": "BooleanLiteral",
-      "offset": 11241,
+      "offset": 11425,
       "length": 4,
       "value": "true"
     },
