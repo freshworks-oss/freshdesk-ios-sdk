@@ -15,6 +15,12 @@ HOW TO USE (for developers):
 
 ## [Unreleased]
 
+## [1.6.2] - 2026-12-16
+#### Bug Fixes
+- Fixed an intermittent crash that could occur during app start when SDK APIs were called from multiple threads before the widget finished loading.
+#### Enhancements
+- Improved the stability of the support screen when the keyboard appears.
+
 ## [1.6.1] - 2026-12-04
 #### Bug Fixes
 - Disabled swipe gestures to resolve the blank screen issue encountered during navigation.
