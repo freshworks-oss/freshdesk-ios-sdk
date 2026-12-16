@@ -11143,7 +11143,7 @@
       "kind": "StringLiteral",
       "offset": 1641,
       "length": 7,
-      "value": "\"1.6.1\""
+      "value": "\"1.6.2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDConstants.swift",
@@ -11757,7 +11757,14 @@
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/View\/SDKWebViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 8710,
+      "offset": 1222,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/View\/SDKWebViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 17020,
       "length": 4,
       "value": "true"
     },
@@ -11981,28 +11988,28 @@
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Core\/WidgetStateManager.swift",
       "kind": "BooleanLiteral",
-      "offset": 278,
+      "offset": 275,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Core\/WidgetStateManager.swift",
       "kind": "Dictionary",
-      "offset": 372,
+      "offset": 369,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Core\/WidgetStateManager.swift",
       "kind": "Dictionary",
-      "offset": 456,
+      "offset": 453,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Core\/WidgetStateManager.swift",
       "kind": "StringLiteral",
-      "offset": 505,
+      "offset": 683,
       "length": 25,
       "value": "\"com.freshdesk.sdk.queue\""
     },
@@ -12906,1035 +12913,1175 @@
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
       "offset": 9025,
+      "length": 12,
+      "value": "\"iPhone18,5\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 9081,
+      "length": 12,
+      "value": "\"iPhone 17e\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 9111,
+      "length": 12,
+      "value": "\"iPhone19,2\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 9167,
+      "length": 15,
+      "value": "\"iPhone 18 Pro\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 9200,
+      "length": 12,
+      "value": "\"iPhone19,3\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 9256,
+      "length": 19,
+      "value": "\"iPhone 18 Pro Max\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 9293,
+      "length": 12,
+      "value": "\"iPhone19,4\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 9349,
+      "length": 12,
+      "value": "\"iPhone Duo\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 9379,
       "length": 9,
       "value": "\"iPad2,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9036,
+      "offset": 9390,
       "length": 9,
       "value": "\"iPad2,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9047,
+      "offset": 9401,
       "length": 9,
       "value": "\"iPad2,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9058,
+      "offset": 9412,
       "length": 9,
       "value": "\"iPad2,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9081,
+      "offset": 9435,
       "length": 8,
       "value": "\"iPad 2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9107,
+      "offset": 9461,
       "length": 9,
       "value": "\"iPad3,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9118,
+      "offset": 9472,
       "length": 9,
       "value": "\"iPad3,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9129,
+      "offset": 9483,
       "length": 9,
       "value": "\"iPad3,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9163,
+      "offset": 9517,
       "length": 23,
       "value": "\"iPad (3rd generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9204,
+      "offset": 9558,
       "length": 9,
       "value": "\"iPad3,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9215,
+      "offset": 9569,
       "length": 9,
       "value": "\"iPad3,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9226,
+      "offset": 9580,
       "length": 9,
       "value": "\"iPad3,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9260,
+      "offset": 9614,
       "length": 23,
       "value": "\"iPad (4th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9301,
+      "offset": 9655,
       "length": 10,
       "value": "\"iPad6,11\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9313,
+      "offset": 9667,
       "length": 10,
       "value": "\"iPad6,12\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9357,
+      "offset": 9711,
       "length": 23,
       "value": "\"iPad (5th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9398,
+      "offset": 9752,
       "length": 9,
       "value": "\"iPad7,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9409,
+      "offset": 9763,
       "length": 9,
       "value": "\"iPad7,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9454,
+      "offset": 9808,
       "length": 23,
       "value": "\"iPad (6th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9495,
+      "offset": 9849,
       "length": 10,
       "value": "\"iPad7,11\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9507,
+      "offset": 9861,
       "length": 10,
       "value": "\"iPad7,12\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9551,
+      "offset": 9905,
       "length": 23,
       "value": "\"iPad (7th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9592,
+      "offset": 9946,
       "length": 10,
       "value": "\"iPad11,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9604,
+      "offset": 9958,
       "length": 10,
       "value": "\"iPad11,7\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9648,
+      "offset": 10002,
       "length": 23,
       "value": "\"iPad (8th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9689,
+      "offset": 10043,
       "length": 10,
       "value": "\"iPad12,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9701,
+      "offset": 10055,
       "length": 10,
       "value": "\"iPad12,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9745,
+      "offset": 10099,
       "length": 23,
       "value": "\"iPad (9th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9786,
+      "offset": 10140,
       "length": 11,
       "value": "\"iPad13,18\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9799,
+      "offset": 10153,
       "length": 11,
       "value": "\"iPad13,19\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9842,
+      "offset": 10196,
       "length": 24,
       "value": "\"iPad (10th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9884,
+      "offset": 10238,
       "length": 9,
       "value": "\"iPad4,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9895,
+      "offset": 10249,
       "length": 9,
       "value": "\"iPad4,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9906,
+      "offset": 10260,
       "length": 9,
       "value": "\"iPad4,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9940,
+      "offset": 10294,
       "length": 10,
       "value": "\"iPad Air\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9968,
+      "offset": 10322,
       "length": 9,
       "value": "\"iPad5,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 9979,
+      "offset": 10333,
       "length": 9,
       "value": "\"iPad5,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10024,
+      "offset": 10378,
       "length": 12,
       "value": "\"iPad Air 2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10054,
+      "offset": 10408,
       "length": 10,
       "value": "\"iPad11,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10066,
+      "offset": 10420,
       "length": 10,
       "value": "\"iPad11,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10110,
+      "offset": 10464,
       "length": 27,
       "value": "\"iPad Air (3rd generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10155,
+      "offset": 10509,
       "length": 10,
       "value": "\"iPad13,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10167,
+      "offset": 10521,
       "length": 10,
       "value": "\"iPad13,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10211,
+      "offset": 10565,
       "length": 27,
       "value": "\"iPad Air (4th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10256,
+      "offset": 10610,
       "length": 11,
       "value": "\"iPad13,16\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10269,
+      "offset": 10623,
       "length": 11,
       "value": "\"iPad13,17\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10312,
+      "offset": 10666,
       "length": 27,
       "value": "\"iPad Air (5th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10357,
+      "offset": 10711,
       "length": 10,
       "value": "\"iPad14,8\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10369,
+      "offset": 10723,
       "length": 10,
       "value": "\"iPad14,9\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10413,
+      "offset": 10767,
       "length": 27,
       "value": "\"iPad Air (6th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10458,
+      "offset": 10812,
       "length": 9,
       "value": "\"iPad2,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10469,
+      "offset": 10823,
       "length": 9,
       "value": "\"iPad2,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10480,
+      "offset": 10834,
       "length": 9,
       "value": "\"iPad2,7\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10514,
+      "offset": 10868,
       "length": 11,
       "value": "\"iPad mini\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10543,
+      "offset": 10897,
       "length": 9,
       "value": "\"iPad4,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10554,
+      "offset": 10908,
       "length": 9,
       "value": "\"iPad4,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10565,
+      "offset": 10919,
       "length": 9,
       "value": "\"iPad4,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10599,
+      "offset": 10953,
       "length": 13,
       "value": "\"iPad mini 2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10630,
+      "offset": 10984,
       "length": 9,
       "value": "\"iPad4,7\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10641,
+      "offset": 10995,
       "length": 9,
       "value": "\"iPad4,8\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10652,
+      "offset": 11006,
       "length": 9,
       "value": "\"iPad4,9\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10686,
+      "offset": 11040,
       "length": 13,
       "value": "\"iPad mini 3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10717,
+      "offset": 11071,
       "length": 9,
       "value": "\"iPad5,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10728,
+      "offset": 11082,
       "length": 9,
       "value": "\"iPad5,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10773,
+      "offset": 11127,
       "length": 13,
       "value": "\"iPad mini 4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10804,
+      "offset": 11158,
       "length": 10,
       "value": "\"iPad11,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10816,
+      "offset": 11170,
       "length": 10,
       "value": "\"iPad11,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10860,
+      "offset": 11214,
       "length": 28,
       "value": "\"iPad mini (5th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10906,
+      "offset": 11260,
       "length": 10,
       "value": "\"iPad14,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10918,
+      "offset": 11272,
       "length": 10,
       "value": "\"iPad14,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 10962,
+      "offset": 11316,
       "length": 28,
       "value": "\"iPad mini (6th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11008,
+      "offset": 11362,
       "length": 9,
       "value": "\"iPad6,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11019,
+      "offset": 11373,
       "length": 9,
       "value": "\"iPad6,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11064,
+      "offset": 11418,
       "length": 21,
       "value": "\"iPad Pro (9.7-inch)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11103,
+      "offset": 11457,
       "length": 9,
       "value": "\"iPad7,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11114,
+      "offset": 11468,
       "length": 9,
       "value": "\"iPad7,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11159,
+      "offset": 11513,
       "length": 22,
       "value": "\"iPad Pro (10.5-inch)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11199,
+      "offset": 11553,
       "length": 9,
       "value": "\"iPad8,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11210,
+      "offset": 11564,
       "length": 9,
       "value": "\"iPad8,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11221,
+      "offset": 11575,
       "length": 9,
       "value": "\"iPad8,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11232,
+      "offset": 11586,
       "length": 9,
       "value": "\"iPad8,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11255,
+      "offset": 11609,
       "length": 37,
       "value": "\"iPad Pro (11-inch) (1st generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11310,
+      "offset": 11664,
       "length": 9,
       "value": "\"iPad8,9\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11321,
+      "offset": 11675,
       "length": 10,
       "value": "\"iPad8,10\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11366,
+      "offset": 11720,
       "length": 37,
       "value": "\"iPad Pro (11-inch) (2nd generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11421,
+      "offset": 11775,
       "length": 10,
       "value": "\"iPad13,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11433,
+      "offset": 11787,
       "length": 10,
       "value": "\"iPad13,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11445,
+      "offset": 11799,
       "length": 10,
       "value": "\"iPad13,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11457,
+      "offset": 11811,
       "length": 10,
       "value": "\"iPad13,7\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11477,
+      "offset": 11831,
       "length": 37,
       "value": "\"iPad Pro (11-inch) (3rd generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11532,
+      "offset": 11886,
       "length": 10,
       "value": "\"iPad14,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11544,
+      "offset": 11898,
       "length": 10,
       "value": "\"iPad14,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11588,
+      "offset": 11942,
       "length": 37,
       "value": "\"iPad Pro (11-inch) (4th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11643,
+      "offset": 11997,
       "length": 9,
       "value": "\"iPad6,7\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11654,
+      "offset": 12008,
       "length": 9,
       "value": "\"iPad6,8\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11699,
+      "offset": 12053,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (1st generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11756,
+      "offset": 12110,
       "length": 9,
       "value": "\"iPad7,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11767,
+      "offset": 12121,
       "length": 9,
       "value": "\"iPad7,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11812,
+      "offset": 12166,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (2nd generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11869,
+      "offset": 12223,
       "length": 9,
       "value": "\"iPad8,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11880,
+      "offset": 12234,
       "length": 9,
       "value": "\"iPad8,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11891,
+      "offset": 12245,
       "length": 9,
       "value": "\"iPad8,7\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11902,
+      "offset": 12256,
       "length": 9,
       "value": "\"iPad8,8\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11925,
+      "offset": 12279,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (3rd generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11982,
+      "offset": 12336,
       "length": 10,
       "value": "\"iPad8,11\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 11994,
+      "offset": 12348,
       "length": 10,
       "value": "\"iPad8,12\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12038,
+      "offset": 12392,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (4th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12095,
+      "offset": 12449,
       "length": 10,
       "value": "\"iPad13,8\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12107,
+      "offset": 12461,
       "length": 10,
       "value": "\"iPad13,9\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12119,
+      "offset": 12473,
       "length": 11,
       "value": "\"iPad13,10\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12132,
+      "offset": 12486,
       "length": 11,
       "value": "\"iPad13,11\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12151,
+      "offset": 12505,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (5th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12208,
+      "offset": 12562,
       "length": 10,
       "value": "\"iPad14,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12220,
+      "offset": 12574,
       "length": 10,
       "value": "\"iPad14,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12264,
+      "offset": 12618,
       "length": 39,
       "value": "\"iPad Pro (12.9-inch) (6th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12321,
+      "offset": 12675,
       "length": 10,
       "value": "\"iPad15,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12333,
+      "offset": 12687,
       "length": 10,
       "value": "\"iPad15,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12377,
+      "offset": 12731,
       "length": 37,
       "value": "\"iPad Air (11-inch) (7th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12432,
+      "offset": 12786,
       "length": 10,
       "value": "\"iPad15,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12444,
+      "offset": 12798,
       "length": 10,
       "value": "\"iPad15,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12488,
+      "offset": 12842,
       "length": 37,
       "value": "\"iPad Air (13-inch) (7th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12543,
+      "offset": 12897,
       "length": 10,
       "value": "\"iPad15,7\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12555,
+      "offset": 12909,
       "length": 10,
       "value": "\"iPad15,8\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12599,
+      "offset": 12953,
       "length": 24,
       "value": "\"iPad (11th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12641,
+      "offset": 12995,
       "length": 10,
       "value": "\"iPad16,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12653,
+      "offset": 13007,
       "length": 10,
       "value": "\"iPad16,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12697,
+      "offset": 13051,
       "length": 28,
       "value": "\"iPad mini (7th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12743,
+      "offset": 13097,
       "length": 10,
       "value": "\"iPad16,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12755,
+      "offset": 13109,
       "length": 10,
       "value": "\"iPad16,4\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12799,
+      "offset": 13153,
       "length": 37,
       "value": "\"iPad Pro (11-inch) (5th generation)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12854,
+      "offset": 13208,
       "length": 10,
       "value": "\"iPad16,5\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12866,
+      "offset": 13220,
       "length": 10,
       "value": "\"iPad16,6\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12910,
-      "length": 39,
-      "value": "\"iPad Pro (12.9-inch) (7th generation)\""
+      "offset": 13264,
+      "length": 25,
+      "value": "\"iPad Pro (13-inch) (M4)\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 12984,
+      "offset": 13307,
+      "length": 10,
+      "value": "\"iPad16,8\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13319,
+      "length": 10,
+      "value": "\"iPad16,9\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13363,
+      "length": 25,
+      "value": "\"iPad Air (11-inch) (M4)\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13406,
+      "length": 11,
+      "value": "\"iPad16,10\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13419,
+      "length": 11,
+      "value": "\"iPad16,11\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13462,
+      "length": 25,
+      "value": "\"iPad Air (13-inch) (M4)\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13505,
+      "length": 10,
+      "value": "\"iPad17,1\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13517,
+      "length": 10,
+      "value": "\"iPad17,2\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13561,
+      "length": 25,
+      "value": "\"iPad Pro (11-inch) (M5)\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13604,
+      "length": 10,
+      "value": "\"iPad17,3\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13616,
+      "length": 10,
+      "value": "\"iPad17,4\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13660,
+      "length": 25,
+      "value": "\"iPad Pro (13-inch) (M5)\""
+    },
+    {
+      "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
+      "kind": "StringLiteral",
+      "offset": 13720,
       "length": 12,
       "value": "\"AppleTV5,3\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13040,
+      "offset": 13776,
       "length": 10,
       "value": "\"Apple TV\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13068,
+      "offset": 13804,
       "length": 12,
       "value": "\"AppleTV6,2\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13124,
+      "offset": 13860,
       "length": 13,
       "value": "\"Apple TV 4K\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13155,
+      "offset": 13891,
       "length": 19,
       "value": "\"AudioAccessory1,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13211,
+      "offset": 13947,
       "length": 9,
       "value": "\"HomePod\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13238,
+      "offset": 13974,
       "length": 19,
       "value": "\"AudioAccessory5,1\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13294,
+      "offset": 14030,
       "length": 14,
       "value": "\"HomePod mini\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13326,
+      "offset": 14062,
       "length": 6,
       "value": "\"i386\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13334,
+      "offset": 14070,
       "length": 8,
       "value": "\"x86_64\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13344,
+      "offset": 14080,
       "length": 7,
       "value": "\"arm64\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13382,
+      "offset": 14118,
       "length": 104,
       "value": "\"Simulator \""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13445,
+      "offset": 14181,
       "length": 28,
       "value": "\"SIMULATOR_MODEL_IDENTIFIER\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13478,
+      "offset": 14214,
       "length": 5,
       "value": "\"iOS\""
     },
     {
       "filePath": "\/Users\/fcp\/github-action-freshworks-runner\/_work\/freshdesk_ios_sdk_dev\/freshdesk_ios_sdk_dev\/Sources\/FreshdeskSDK\/LWSDK\/Common\/FDExtentions.swift",
       "kind": "StringLiteral",
-      "offset": 13485,
+      "offset": 14221,
       "length": 1,
       "value": "\"\""
     }
